@@ -1,0 +1,21 @@
+{
+  "name": "vr-sdk",
+  "version": "0.1.0",
+  "description": "A lightweight WebXR JavaScript SDK for browser-based VR experiences",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/VRSDK.js"
+  },
+  "keywords": [
+    "vr",
+    "webxr",
+    "immersive",
+    "xr"
+  ],
+  "license": "MIT"
+}
